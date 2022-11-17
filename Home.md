@@ -1,0 +1,118 @@
+Welcome to the find-sdg-research wiki!
+
+## Editor workflow 
+
+This site uses Github to edit the markdown files and site structure. To start editing go to [the branches page](https://github.com/SDGforskning/find-sdg-research/branches) and create a new branch. You will do all your editing in this branch.
+
+
+Link to branches page:
+
+<img width="1058" alt="branch-link" src="https://user-images.githubusercontent.com/1462693/202488204-8045eeab-c459-458e-b859-9dadc1b6cb09.png">
+
+Click "New branch"
+
+<img width="815" alt="click-new-branch" src="https://user-images.githubusercontent.com/1462693/202488556-ff874726-d4d4-4d19-9feb-68daabdbafff.png">
+
+Name and create a branch:
+
+<img width="585" alt="Name and create a branch" src="https://user-images.githubusercontent.com/1462693/202487143-9f7a61ac-c2d7-45e4-9538-806d99a9f7ab.png">
+
+
+To start editing you first need to click the link for the new branch:
+
+<img width="787" alt="go-to-new-branch" src="https://user-images.githubusercontent.com/1462693/202488995-3f0c8441-de55-4d18-b808-6fb016ab4e68.png">
+
+### Folder structure
+
+The site content is organised under `pages` folder, in .mdx files. These are Markdown files with the possibility to add more advanced stuff (talk to the developer 😄).
+
+The folder structure dictates the URL paths. 
+
+* https://find-sdg-research.vercel.app/help/search-tips is =>
+  * `/pages/help/search-tips.en.md`
+* The home page is => 
+  * `/pages/index.*.mdx`
+* The search page is =>
+  * `/pages/search.*.mdx`
+
+As you can see there are two files for each page, one in english and one in norwegian (well, doh). 
+
+### Editing a single page
+
+If you navigated to the page you want to edit you under `pages/`,  click the edit button, the pen icon. Now you are in the single page editing mode of Github.
+
+<img width="1058" alt="edit-single-page-button" src="https://user-images.githubusercontent.com/1462693/202490230-9118d04b-407b-4f71-8d1f-b225a64f1cf4.png">
+
+When you have finished making your changes, you can propose changes or _commit_. Choose the *"Create a new branch for this commit and start a pull request"*. This is important, do not try to commit directly 😠.
+
+<img width="1041" alt="propose-changes-in-pr" src="https://user-images.githubusercontent.com/1462693/202491201-b7f295b7-1cc8-41b0-a067-a37026709c53.png">
+
+You will be taken to the "Open a pull request" page where you can add a short description of the change you have done. Click "Create pull request".
+
+<img width="1081" alt="create-pull-request" src="https://user-images.githubusercontent.com/1462693/202491531-473cc8ff-6fbe-4238-95cd-d8d9a684a149.png">
+
+Now this has created a pull request that will test your changes and give you a preview.
+
+<img width="775" alt="preview-link" src="https://user-images.githubusercontent.com/1462693/202492288-541fcac6-39fd-4759-8214-40305d2aed37.png">
+
+The Vercel bot will give you a link to the site preview when the new page is ready. It is the coolest stuff ever.
+
+If everything looks good, your proposed changes will be approved, merged and published to the public. And you are done! 😃 
+
+Why do your changes need to be approved?! When a team work on the same files it is important to keep the project "healthy". This removes som pitfalls.
+
+If you are an administrator, you can merge the pull request yourself. This process is being tested. 
+
+You can also delete the branch safely now.
+
+### Advanced editing
+
+If you are editing multiple pages or are changing the site structure and navigation you should use the built in editor.
+
+You can now either change the `.com` part of the URL or navigate to the page you want to edit, e.g. under `pages/` and choose "Open in github.dev" in the "pen" options.
+
+<img width="813" alt="open-in-github-dev" src="https://user-images.githubusercontent.com/1462693/202493813-0166c426-72a1-4fd8-885d-7a95801cf583.png">
+
+You will now open the branch in an advanced code editor, the same as the developer uses 👍. 
+
+Github dev (VS Code):
+
+<img width="1032" alt="github-dev-page" src="https://user-images.githubusercontent.com/1462693/202494065-32b7697e-1171-4c5a-a1dd-3a8f170848b1.png">
+
+Commit:
+
+<img width="1096" alt="github-dev-commit" src="https://user-images.githubusercontent.com/1462693/202494418-0cd56950-9861-4652-93c8-633c04f7d04c.png">
+
+Pull request:
+
+<img width="1098" alt="github-dev-pr" src="https://user-images.githubusercontent.com/1462693/202494480-52b2c36b-a19a-4b7e-ab12-aea12f45f511.png">
+
+
+## _meta files
+
+All the folders in `/pages` have `_meta.*.json` files. These control the header navigation and the table of content sidebars and are important for the functionality of the site.
+
+### Homepage _meta.*.json
+
+This controls the header navigation and can hide pages in the navigation or create dropdown menus.
+
+A `_meta.*.json` file have this structure: 
+
+```json5
+{
+  "sustainable-development-goals": { // the "key" is a file name in the folder minus language code and filetype
+    "title": "Om bærekraftsmålene"
+  },
+  "about-this-service": "Om denne tjenesten", // this is a short form for the page above
+  "search-strings": {
+    "title": "Søkestrenger"
+  },
+  "contact": {
+    "title": "Kontakt"
+  }
+}
+```
+
+The file name is the same across languages, only the title is translated.
+
+Why do we need these files? Because the web application needs to know the order of the pages.
