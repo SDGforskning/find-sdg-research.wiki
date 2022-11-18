@@ -4,7 +4,6 @@ Welcome to the find-sdg-research wiki!
 
 This site uses Github to edit the markdown files and site structure. To start editing go to [the branches page](https://github.com/SDGforskning/find-sdg-research/branches) and create a new branch. You will do all your editing in this branch.
 
-
 Link to branches page:
 
 <img width="1058" alt="branch-link" src="https://user-images.githubusercontent.com/1462693/202488204-8045eeab-c459-458e-b859-9dadc1b6cb09.png">
@@ -16,7 +15,6 @@ Click "New branch"
 Name and create a branch:
 
 <img width="585" alt="Name and create a branch" src="https://user-images.githubusercontent.com/1462693/202487143-9f7a61ac-c2d7-45e4-9538-806d99a9f7ab.png">
-
 
 To start editing you first need to click the link for the new branch:
 
@@ -67,9 +65,9 @@ You can also delete the branch safely now.
 
 ### Advanced editing
 
-If you are editing multiple pages or are changing the site structure and navigation you should use the built in editor.
+If you are editing multiple pages or are changing the site structure and navigation you should use the built in editor. 
 
-You can now either change the `.com` part of the URL or navigate to the page you want to edit, e.g. under `pages/` and choose "Open in github.dev" in the "pen" options.
+You can now either change the `.com` part of the URL to .dev or navigate to the page you want to edit, e.g. under `pages/` and choose "Open in github.dev" in the "pen" options.
 
 <img width="813" alt="open-in-github-dev" src="https://user-images.githubusercontent.com/1462693/202493813-0166c426-72a1-4fd8-885d-7a95801cf583.png">
 
@@ -83,7 +81,7 @@ Commit:
 
 <img width="1096" alt="github-dev-commit" src="https://user-images.githubusercontent.com/1462693/202494418-0cd56950-9861-4652-93c8-633c04f7d04c.png">
 
-Pull request:
+Pull request - note that you can create a pull request as a draft if you want to do more commits on it later.
 
 <img width="1098" alt="github-dev-pr" src="https://user-images.githubusercontent.com/1462693/202494480-52b2c36b-a19a-4b7e-ab12-aea12f45f511.png">
 
@@ -96,7 +94,7 @@ All the folders in `/pages` have `_meta.*.json` files. These control the header 
 
 This controls the header navigation and can hide pages in the navigation or create dropdown menus.
 
-A `_meta.*.json` file have this structure: 
+A `_meta.*.json` file has this structure: 
 
 ```json5
 {
@@ -113,6 +111,6 @@ A `_meta.*.json` file have this structure:
 }
 ```
 
-The file name is the same across languages, only the title is translated.
+The file name is the same across languages (e.g. contact.no.mdx and contact.en.mdx), and will show as the page URL. Only the title is translated by the meta files.
 
-Why do we need these files? Because the web application needs to know the order of the pages.
+Why do we need these files? Because the web application needs to know the order of the pages. Re-order the structure by changing the list order in these files.
