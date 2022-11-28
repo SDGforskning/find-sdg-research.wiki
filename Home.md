@@ -85,6 +85,9 @@ Pull request - note that you can create a pull request as a draft if you want to
 
 <img width="1098" alt="github-dev-pr" src="https://user-images.githubusercontent.com/1462693/202494480-52b2c36b-a19a-4b7e-ab12-aea12f45f511.png">
 
+## Internal links
+
+Don't link the whole URL. Instead, use the bit after "pages" in the file structure. For example: `For more help about searching [see our search tips](/hjelp/sokehjelp)`
 
 ## _meta files
 
