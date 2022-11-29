@@ -87,11 +87,43 @@ Pull request - note that you can create a pull request as a draft if you want to
 
 ## Internal links
 
-Don't link the whole URL. Instead, use the bit after "pages" in the file structure. For example: `For more help about searching [see our search tips](/hjelp/sokehjelp)`
+Don't link the whole URL. Instead, use the bit after "pages" in the file structure. For example: `For more help about searching [see our search tips](/hjelp/sokehjelp)`. We do not need to specify the language (it detects the existing language settings).
 
 ## SDG icons
 
 The icons on the front page, their size, and the links they lead to are controlled from /lib/goals.ts. The images themselves are under /public/images/sdg.
+
+## Editing the banner
+
+This is done in theme.config.tsx. 
+
+Plain text:
+```
+banner: {
+    key: "sdg-v1",
+    text: () => {
+      return (
+        <>
+          SDG dataset v1.0 is released! #plain text
+        </>
+      )
+    },
+  },
+```
+Link:
+```
+banner: {
+    key: "sdg-v1",
+    text: () => {
+    const { locale } = useRouter()
+      return (
+        <>
+          <a href='/accessibility-statement'>{locale === 'en' ? 'Accessibility statement' : 'Tilgjengelighetserklæring'}</a>
+        </>
+      )
+    },
+  },
+```
 
 ## _meta files
 
