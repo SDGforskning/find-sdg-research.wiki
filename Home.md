@@ -89,6 +89,10 @@ Pull request - note that you can create a pull request as a draft if you want to
 
 Don't link the whole URL. Instead, use the bit after "pages" in the file structure. For example: `For more help about searching [see our search tips](/hjelp/sokehjelp)`
 
+## SDG icons
+
+The icons on the front page, their size, and the links they lead to are controlled from /lib/goals.ts. The images themselves are under /public/images/sdg.
+
 ## _meta files
 
 All the folders in `/pages` have `_meta.*.json` files. These control the header navigation and the table of content sidebars and are important for the functionality of the site.
