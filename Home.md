@@ -2,7 +2,7 @@ Welcome to the find-sdg-research wiki!
 
 ## Editor workflow 
 
-This site uses Github to edit the markdown files and site structure. To start editing go to [the branches page](https://github.com/SDGforskning/find-sdg-research/branches) and create a new branch. You will do all your editing in this branch.
+This site uses Github to edit the markdown files and site structure. To start editing go to [the branches page](https://github.com/SDGforskning/find-sdg-research/branches) and create a new branch. You will do all your editing in this branch. 
 
 Link to branches page:
 
@@ -55,13 +55,17 @@ Now this has created a pull request that will test your changes and give you a p
 
 The Vercel bot will give you a link to the site preview when the new page is ready. It is the coolest stuff ever.
 
-If everything looks good, your proposed changes will be approved, merged and published to the public. And you are done! 😃 
+Does everything look good? 
 
-Why do your changes need to be approved?! When a team work on the same files it is important to keep the project "healthy". This removes som pitfalls.
+**Yes**: If everything looks good to you, you can "ask for a review" in the top right hand corner. After the person you ask for a review from looks over your proposed changes, and approves them, the pull request (and your changes) can be merged with main and published to the public. And you are done! 😃 
 
-If you are an administrator, you can merge the pull request yourself. This process is being tested. 
+Why do your changes need to be approved?! When a team work on the same files it is important to keep the project "healthy". This removes some pitfalls. If you are an administrator, you can merge the pull request yourself. This process is being tested. 
 
-You can also delete the branch safely now.
+**No**: If you realise at this point, actually, you would like to make some more changes to the same file, you do not need to create a new branch or new pull request. You can edit further and commit as long as you are editing *on the same branch* as the pull request - the edits will be added to the pull request automatically, and will generate a new preview (see under; commits marked in red, previews in yellow).
+
+<img width="775" alt="preview-link" src="https://user-images.githubusercontent.com/42732381/205867377-4832167f-9d33-40fd-8bdd-2b55c7c8af7f.png">
+
+After the pull request has been merged, you can delete the branch safely now.
 
 ### Advanced editing
 
