@@ -129,6 +129,13 @@ banner: {
   },
 ```
 
+## Editing the preview text in search boxes
+
+Navigate to file:
+Components > Search > Search.js / HomeSearchBox.js
+
+![image](https://user-images.githubusercontent.com/42732381/208642755-480a6331-a821-4b53-9917-66b6c0d90696.png)
+
 ## _meta files
 
 All the folders in `/pages` have `_meta.*.json` files. These control the header navigation and the table of content sidebars and are important for the functionality of the site.
